@@ -1,4 +1,4 @@
-<h1 align="center">Hi there, I'm Kaiyu! 👋</h1>
+<h1 align="center">Hi, I'm Kaiyu 👋</h1>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
@@ -19,26 +19,34 @@
 - 🌱 Exploring how AI systems can learn, reason, and make reliable decisions.
 - ⚡ Learning by building.
 
-### Languages & Tools
+### Tech Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,cpp,java,pytorch,git,github,linux,latex&perline=8" alt="Python, C++, Java, PyTorch, Git, GitHub, Linux, LaTeX" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,cpp,java,pytorch,mongodb,git,github,linux,latex&perline=9" alt="Python, C++, Java, PyTorch, MongoDB, Git, GitHub, Linux, LaTeX" />
+</p>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/Transformers-475569?style=for-the-badge" alt="Transformers" />
+  <img src="https://img.shields.io/badge/PEFT-2563EB?style=for-the-badge" alt="PEFT" />
+</p>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/GRPO-7C3AED?style=flat-square" alt="GRPO" />
+  <img src="https://img.shields.io/badge/LoRA-0891B2?style=flat-square" alt="LoRA" />
+  <img src="https://img.shields.io/badge/RAG-059669?style=flat-square" alt="RAG" />
+  <img src="https://img.shields.io/badge/CLIP-EA580C?style=flat-square" alt="CLIP" />
+  <img src="https://img.shields.io/badge/LLM%20Agents-2563EB?style=flat-square" alt="LLM Agents" />
 </p>
 
 ### Selected Projects
 
-| Project | Description |
-| --- | --- |
-| [Policy Gate](https://github.com/KevinZou2023/policy_gate) | Hierarchical policy memory for financial decision-making |
-| [MSR-Bench & Path-Rank](https://github.com/KevinZou2023/MSR-Bench-Path-Rank) | Skill retrieval and ranking for AI agents |
-| [RAG Homework Helper](https://github.com/KevinZou2023/rag_ai_homeworkhelper_public) | Retrieval-augmented learning assistant |
+- **[MSR-Bench & Path-Rank](https://github.com/KevinZou2023/MSR-Bench-Path-Rank)** — Skill retrieval and ranking for AI agents.
+- **[Policy Gate](https://github.com/KevinZou2023/policy_gate)** — Hierarchical policy memory for financial decision-making.
+- **[RAG Homework Helper](https://github.com/KevinZou2023/rag_ai_homeworkhelper_public)** — Retrieval-augmented learning assistant.
 
-### GitHub Activity
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=KevinZou2023&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KevinZou2023&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
+### Contributions
 
 <p align="center">
   <picture>
